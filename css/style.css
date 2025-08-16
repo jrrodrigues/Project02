@@ -86,6 +86,12 @@ div {
     background-color: yellow;
 }
 
+#mainDivIndex {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 10px;
+}
+
 #mainDivNeighborhood {
     display: grid;
     grid-template-columns: 50% 50%;
@@ -168,11 +174,22 @@ li {
     margin: 20px;
 }
 
-p {
+#pFooter {
+    text-align: center;
     font-family: "Courier New", Monospace;
     font-size: 25px;
     margin-top: 5px;
     margin-bottom: 5px;
     padding-left: 20px;
     padding-right: 10px;
+}
+
+#pIndex {
+    text-align: justify;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 185px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    padding-left: 40px;
+    padding-right: 20px;
 }
